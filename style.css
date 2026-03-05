@@ -1,0 +1,126 @@
+/* TODO: IMPORT STATIC FONT ASSETS */
+@font-face {
+  font-family: "inter";
+  src: url("./assets/fonts/Inter-VariableFont_slnt,wght.ttf");
+}
+
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+
+  --space-50: 4px;
+  --space-100: 8px;
+  --space-150: 12px;
+  --space-200: 16px;
+  --space-300: 24px;
+  --space-500: 40px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "inter", sans-serif;
+  background-color: var(--grey-900);
+  color: var(--white);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  padding: var(--space-500);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-300);
+  background-color: var(--grey-800);
+  width: 65%;
+  max-width: 384px;
+  border-radius: var(--space-150);
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-300);
+}
+
+.card-header__image {
+  height: 88px;
+  width: 88px;
+  border-radius: 50%;
+}
+
+.card-header__name-location {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-50);
+}
+
+.card-header__name {
+  font-size: 24px;
+  line-height: 150%;
+  font-weight: 600;
+  letter-spacing: 0px;
+}
+
+.card-header__location {
+  font-size: 14px;
+  line-height: 150%;
+  font-weight: 700;
+  letter-spacing: 0px;
+  color: var(--green);
+}
+
+.card-header__bio {
+  font-size: 14px;
+  line-height: 150%;
+  font-weight: 400;
+  letter-spacing: 0px;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-200);
+  width: 100%;
+}
+
+.social-links__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: var(--space-150);
+  border-radius: var(--space-100);
+  background-color: var(--grey-700);
+  transition: background-color 0.2s ease-in-out;
+}
+
+.social-links__item:hover {
+  cursor: pointer;
+  background-color: var(--green);
+}
+
+.social-links__item a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 150%;
+  font-weight: 700;
+  letter-spacing: 0px;
+}
